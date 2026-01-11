@@ -1,0 +1,46 @@
+﻿.contact-section {
+  padding: 60px 0;
+  background-color: var(--contact-bg);
+  
+  .card {
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--contact-card-bg);
+    box-shadow: var(--shadow-md);
+  }
+  
+  .form-control {
+    border: 2px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    
+    &:focus {
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 0.25rem rgba(var(--primary-color-rgb, 13, 110, 253), 0.25);
+    }
+  }
+  
+  .btn-primary {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #6610f2 100%);
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    
+    &:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    &:disabled {
+      opacity: 0.65;
+    }
+  }
+  
+  h2, h3, h5 {
+    color: var(--text-primary);
+  }
+  
+  .text-muted {
+    color: var(--text-muted) !important;
+  }
+}

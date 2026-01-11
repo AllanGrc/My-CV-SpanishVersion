@@ -1,0 +1,365 @@
+﻿<section id="experience" class="experience-section py-5">
+  <div class="container">
+    <!-- Título principal -->
+    <div class="row mb-5">
+      <div class="col-12 text-center">
+        <h2 class="display-5 fw-bold text-primary mb-4">
+          <i class="fas fa-briefcase me-3"></i>Experiencia Laboral
+        </h2>
+          <div class="alert alert-light border mt-3 mb-4">
+            <p class="mb-0"><strong>📋 Función Principal:</strong> Impartición de clases: Inglés como Lengua Extranjera en Bachillerato Técnico en Computación y Bachillerato Técnico en Contabilidad.</p>
+          </div>
+        <p class="lead text-muted">Docente especializado en inglés como segunda lengua con más de 20 años de experiencia
+
+          <div class="alert alert-light border mt-3">
+            <p class="mb-0"><strong>📋 Función Principal:</strong> Impartición de clases: Inglés como Lengua Extranjera en Bachillerato Técnico en Computación y Bachillerato Técnico en Contabilidad.</p>
+          </p></div>
+      </div>
+    </div>
+
+    <!-- Experiencia Actual -->
+    <div class="row mb-5">
+      <div class="col-12">
+        <h3 class="h2 mb-4 text-primary border-bottom pb-3">
+          <i class="fas fa-chalkboard-teacher me-2"></i>Experiencia Reciente y Actual
+        </h3>
+        
+        <!-- Centro Tecnológico Monseñor Benedicto Herrera -->
+        <div class="card border-dark shadow-lg mb-4">
+          <div class="card-header bg-dark text-white">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <h4 class="h3 mb-1">Docente de Formación Profesional y Tutor Virtual</h4>
+                <p class="mb-0">Centro Tecnológico Monseñor Benedicto Herrera</p>
+              </div>
+              <span class="badge bg-light text-dark fs-5 px-3 py-2">
+                <i class="fas fa-calendar-alt me-1"></i> Mar 2022 - Dic 2025
+              </span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="row align-items-center">
+              <div class="col-md-3 text-center mb-4 mb-md-0">
+                <div class="p-4 bg-light rounded-3 border">
+                  <i class="fas fa-laptop-code fa-4x text-primary mb-3"></i>
+                  <h5 class="fw-bold mb-1">Formación Técnica</h5>
+                  <p class="text-muted mb-0">Carreras Técnicas</p>
+                  <p class="text-success mb-0 fw-bold">Modalidad Virtual</p>
+                </div>
+              </div>
+              <div class="col-md-9">
+                <h5 class="h5 mb-3 text-secondary">
+                  <i class="fas fa-tasks me-2"></i>Funciones Principales
+                </h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="fas fa-check-circle text-success me-2"></i>
+                    <strong>Impartición de clases:</strong> Inglés como segundo idioma en niveles CEFR B1, A2 y A1 (presencial y virtual)
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check-circle text-success me-2"></i>
+                    <strong>Desarrollo de material:</strong> Didáctico audiovisual para fortalecer contenidos de inglés A1, A2 y B1
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check-circle text-success me-2"></i>
+                    <strong>Diseño e implementación:</strong> Paquetes interactivos SCORM como complemento a evaluaciones en plataformas de estudio
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check-circle text-success me-2"></i>
+                    <strong>Gestión de plataformas:</strong> Administración de contenidos en plataforma virtual para cada estudiante
+                  </li>
+                </ul>
+                <div class="mt-4">
+                  <h6 class="text-secondary mb-3">
+                    <i class="fas fa-cogs me-2"></i>Tecnologías y Competencias:
+                  </h6>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-primary text-white">Enseñanza Virtual</span>
+                    <span class="badge bg-primary text-white">Desarrollo SCORM</span>
+                    <span class="badge bg-success text-white">Plataformas LMS</span>
+                    <span class="badge bg-success text-white">Inglés Técnico</span>
+                    <span class="badge bg-info text-white">Niveles CEFR</span>
+                    <span class="badge bg-info text-white">Material Audiovisual</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- English Center (Dos periodos) -->
+        <div class="card border-success shadow-sm mb-4">
+          <div class="card-header bg-success text-white">
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <h4 class="h3 mb-1">English Center - Director Académico y Docente</h4>
+                <p class="mb-0">Matagalpa y Jinotega</p>
+              </div>
+              <span class="badge bg-light text-success fs-5 px-3 py-2">
+                <i class="fas fa-calendar-alt me-1"></i> 2008 - 2019
+              </span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-6">
+                <h5 class="h5 mb-3">
+                  <i class="fas fa-map-marker-alt me-2 text-success"></i>Matagalpa
+                </h5>
+                <p class="mb-2">
+                  <i class="fas fa-user-tie me-2"></i>
+                  <strong>Cargo:</strong> Docente / Traductor
+                </p>
+                <p class="mb-0">
+                  <i class="fas fa-calendar me-2"></i>
+                  <strong>Periodo:</strong> Ago 2008 - Ene 2014
+                </p>
+              </div>
+              <div class="col-md-6">
+                <h5 class="h5 mb-3">
+                  <i class="fas fa-map-marker-alt me-2 text-success"></i>Jinotega
+                </h5>
+                <p class="mb-2">
+                  <i class="fas fa-user-tie me-2"></i>
+                  <strong>Cargo:</strong> Director Académico / Docente / Traductor
+                </p>
+                <p class="mb-0">
+                  <i class="fas fa-calendar me-2"></i>
+                  <strong>Periodo:</strong> Feb 2014 - Ene 2019
+                </p>
+              </div>
+            </div>
+            
+            <div class="mt-4">
+              <h6 class="text-secondary mb-3">
+                <i class="fas fa-tasks me-2"></i>Funciones como Director Académico:
+              </h6>
+              <div class="row">
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Administración de recursos académicos y personal
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Planificación e implementación de capacitaciones
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Desarrollo de políticas educacionales
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Enseñanza de inglés en diferentes niveles
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Preparación de materiales de curso
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Gestión de bases de datos estudiantiles
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Diseño de lecciones personalizadas
+                    </li>
+                    <li class="mb-2">
+                      <i class="fas fa-check-circle text-success me-2"></i>
+                      Trabajos de traducción e interpretación
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experiencia en Educación Superior -->
+    <div class="row mb-5">
+      <div class="col-12">
+        <h3 class="h2 mb-4 text-primary border-bottom pb-3">
+          <i class="fas fa-university me-2"></i>Experiencia en Educación Superior (ESP)
+        </h3>
+        
+        <div class="row g-4">
+          <!-- Universidad Popular de Nicaragua -->
+          <div class="col-md-6">
+            <div class="card h-100 border-primary border-2">
+              <div class="card-header bg-primary text-white">
+                <h5 class="h5 mb-0">Universidad Popular de Nicaragua</h5>
+                <p class="mb-0 opacity-75">Matagalpa</p>
+              </div>
+              <div class="card-body">
+                <p class="mb-2">
+                  <i class="fas fa-user-graduate me-2 text-primary"></i>
+                  <strong>Cargo:</strong> Docente de Inglés ESP
+                </p>
+                <p class="mb-2">
+                  <i class="fas fa-calendar me-2 text-primary"></i>
+                  <strong>Periodo:</strong> 2007 - 2008
+                </p>
+                <p class="mb-0">
+                  <i class="fas fa-book me-2 text-primary"></i>
+                  <strong>Carreras:</strong> 
+                </p>
+                <ul class="mt-2 mb-0">
+                  <li>Diseño y Construcción (2008)</li>
+                  <li>Ingeniería en Computación y Sistemas</li>
+                  <li>Ingeniería Industrial</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Universidad del Norte de Nicaragua -->
+          <div class="col-md-6">
+            <div class="card h-100 border-success border-2">
+              <div class="card-header bg-success text-white">
+                <h5 class="h5 mb-0">Universidad del Norte de Nicaragua</h5>
+                <p class="mb-0 opacity-75">Jinotega</p>
+              </div>
+              <div class="card-body">
+                <p class="mb-2">
+                  <i class="fas fa-user-graduate me-2 text-success"></i>
+                  <strong>Cargo:</strong> Docente de Inglés ESP
+                </p>
+                <p class="mb-2">
+                  <i class="fas fa-calendar me-2 text-success"></i>
+                  <strong>Periodo:</strong> Primer Semestre 2008
+                </p>
+                <p class="mb-0">
+                  <i class="fas fa-book me-2 text-success"></i>
+                  <strong>Carreras:</strong> 
+                </p>
+                <ul class="mt-2 mb-0">
+                  <li>Ingeniería en Computación y Sistemas</li>
+                  <li>Turismo Internacional Sostenible</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Otras Experiencias Relevantes -->
+    <div class="row mb-5">
+      <div class="col-12">
+        <h3 class="h2 mb-4 text-primary border-bottom pb-3">
+          <i class="fas fa-school me-2"></i>Otras Experiencias Educativas
+        </h3>
+        
+        <div class="row g-4">
+          <!-- Colegio Simón Bolívar -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-header bg-warning bg-opacity-10">
+                <h5 class="h5 mb-2">Colegio Simón Bolívar</h5>
+                <p class="text-dark mb-1">
+                  <i class="fas fa-calendar me-1"></i>
+                  <strong>2004 - 2008</strong>
+                </p>
+                <span class="badge bg-warning text-dark">Secundaria</span>
+              </div>
+              <div class="card-body">
+                <p class="card-text text-dark">
+                  Docente de Inglés en modalidades de Primaria, Secundaria, Secundaria a Distancia y Secundaria por Madurez.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Instituto Latinoamericano de Computación -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-header bg-info bg-opacity-10">
+                <h5 class="h5 mb-2">ILCOMP / Instituto de Computación</h5>
+                <p class="text-dark mb-1">
+                  <i class="fas fa-calendar me-1"></i>
+                  <strong>2001 - 2024</strong>
+                </p>
+                <span class="badge bg-info text-white">Inglés Técnico</span>
+              </div>
+              <div class="card-body">
+                <p class="card-text text-dark">
+                  Instructor de Inglés Técnico en Computación en múltiples instituciones durante más de 20 años.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Varias Instituciones -->
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-header bg-primary bg-opacity-10">
+                <h5 class="h5 mb-2">Otras Instituciones</h5>
+                <p class="text-dark mb-1">
+                  <i class="fas fa-calendar me-1"></i>
+                  <strong>2001 - 2006</strong>
+                </p>
+                <span class="badge bg-primary text-white">Diversas</span>
+              </div>
+              <div class="card-body">
+                <p class="card-text text-dark">
+                  Experiencia en Colegio La Inmaculada, Instituto Didáctico del Norte, Escuela Técnica Agropecuaria, y más.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resumen Estadístico REAL -->
+    <div class="row">
+      <div class="col-12">
+        <div class="card border-0 shadow-lg bg-gradient-primary text-white">
+          <div class="card-body p-5">
+            <div class="row text-center">
+              <div class="col-md-3 col-6 mb-4">
+                <h3 class="display-4 fw-bold">20+</h3>
+                <p class="mb-0">Años de Experiencia</p>
+                <small>Desde 2001</small>
+              </div>
+              <div class="col-md-3 col-6 mb-4">
+                <h3 class="display-4 fw-bold">15+</h3>
+                <p class="mb-0">Instituciones</p>
+                <small>Experiencia Diversa</small>
+              </div>
+              <div class="col-md-3 col-6 mb-4">
+                <h3 class="display-4 fw-bold">10+</h3>
+                <p class="mb-0">Niveles Educativos</p>
+                <small>Primaria a Universidad</small>
+              </div>
+              <div class="col-md-3 col-6 mb-4">
+                <h3 class="display-4 fw-bold">5+</h3>
+                <p class="mb-0">Carreras Técnicas</p>
+                <small>Inglés ESP Especializado</small>
+              </div>
+            </div>
+            <div class="text-center mt-4">
+              <p class="lead mb-0 fst-italic">
+                <i class="fas fa-quote-left me-2"></i>
+                Especialista en adaptar la enseñanza del inglés a diversos contextos educativos y necesidades profesionales
+                <i class="fas fa-quote-right ms-2"></i>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+

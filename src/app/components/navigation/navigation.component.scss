@@ -1,0 +1,22 @@
+﻿.navbar {
+  background-color: #f8f9fa !important;
+  
+  .navbar-nav {
+    .nav-item {
+      margin: 0 0.5rem;
+      
+      .nav-link {
+        font-weight: 500;
+        color: #495057;
+        padding: 0.5rem 1rem;
+        border-radius: 0.25rem;
+        transition: all 0.3s ease;
+        
+        &:hover {
+          color: #0d6efd;
+          background-color: rgba(13, 110, 253, 0.1);
+        }
+      }
+    }
+  }
+}
